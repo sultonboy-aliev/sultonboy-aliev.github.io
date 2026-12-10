@@ -80,6 +80,13 @@
     .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; }
     .subtitle-accent { color: var(--accent); font-size: 0.92rem; margin: 0.25rem 0 0.6rem; font-weight: 500; }
     .muted-text { color: var(--text-muted); font-size: 0.93rem; }
+    .exp-list {
+      padding-left: 1.15rem;
+      color: var(--text-muted);
+      font-size: 0.93rem;
+      display: grid;
+      gap: 0.45rem;
+    }
 
     .tag {
       display: inline-block; font-size: 0.78rem; padding: 0.22rem 0.68rem;
@@ -141,6 +148,7 @@
     <ul class="nav-links">
       <li><a href="#about">About</a></li>
       <li><a href="#education">Education</a></li>
+      <li><a href="#experience">Experience</a></li>
       <li><a href="#certifications">Certifications</a></li>
       <li><a href="#projects">Projects</a></li>
       <li><a href="#contact">Contact</a></li>
@@ -193,6 +201,29 @@
         <h3>B.Sc. Economics with Finance</h3>
         <p class="subtitle-accent">Westminster International University in Tashkent (WIUT)</p>
         <p class="muted-text">Quantitative finance, statistical modeling, and macroeconomic policy analysis.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2 class="section-title">Work Experience</h2>
+    <div class="grid-2">
+      <div class="card">
+        <h3>International Client &amp; Pricing Operations Specialist</h3>
+        <p class="subtitle-accent">TopBusinessClass (U.S. &amp; EU Market) · 03/2025 – 06/2025</p>
+        <ul class="exp-list">
+          <li>Analyzed international Business and First-Class fare structures alongside seasonal promotions to optimize complex multi-leg itineraries and client pricing across U.S. and European markets.</li>
+          <li>Managed end-to-end commercial communication and tailored pricing proposals for international clients in English.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Operations &amp; Freight Coordinator</h3>
+        <p class="subtitle-accent">G7 Trucking Inc. (U.S. Logistics Operations) · 10/2021 – 07/2022</p>
+        <ul class="exp-list">
+          <li>Scheduled interstate U.S. freight loads (including Amazon shipments) to maximize capacity utilization and optimize per-mile spot rates.</li>
+          <li>Audited and verified operational compliance documentation (POD, BOL) against U.S. transport and regulatory standards.</li>
+        </ul>
       </div>
     </div>
   </section>
@@ -297,7 +328,7 @@
   </section>
 
   <footer>
-    © 2026 Sultonboy Aliev · <a href="https://github.com/sultonboy-aliev" style="color: var(--accent); text-decoration: none;">GitHub</a> · <a href="https://www.linkedin.com/in/sultonboy-aliev-250b0a206" style="color: var(--accent); text-decoration: none;">LinkedIn</a>
+    © 2026 Sultonboy Aliev · <a href="https://github.com/sultonboy-aliev" style="color: var(--accent); text-decoration: none;">GitHub</a> · <a href="https://www.linkedin.com/in/sultonboyaliev" style="color: var(--accent); text-decoration: none;">LinkedIn</a>
   </footer>
 
   <script>
@@ -309,7 +340,7 @@
       });
     }
 
-   async function sendContactEmail(event) {
+    async function sendContactEmail(event) {
       event.preventDefault();
       const submitBtn = event.target.querySelector('button[type="submit"]');
       const statusEl = document.getElementById('form-status');
@@ -329,7 +360,7 @@
             'Accept': 'application/json'
           },
           body: JSON.stringify({
-            access_key: '620b234e-09f6-4ef8-a4ad-d7e94c84a75c',
+            access_key: 'P620b234e-09f6-4ef8-a4ad-d7e94c84a75c',
             name: name,
             email: email,
             message: message,
@@ -351,3 +382,6 @@
         submitBtn.textContent = 'Send Message';
       }
     }
+  </script>
+</body>
+</html>
