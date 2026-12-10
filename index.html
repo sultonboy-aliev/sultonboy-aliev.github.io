@@ -3,11 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sultonboy Aliev – Energy & Sustainability Data Analyst</title>
+  <title>Sultonboy Aliev – Energy & Power Market Analyst</title>
   <style>
     :root {
       --bg-dark: #0b1120;
       --bg-card: #131c31;
+      --bg-input: #0e1628;
       --border-subtle: #1e2d4a;
       --accent: #14b8a6;
       --accent-hover: #0d9488;
@@ -43,12 +44,13 @@
     .hero h1 { font-size: clamp(2.2rem, 5vw, 3.5rem); font-weight: 700; margin-bottom: 0.4rem; }
     .hero h1 span { color: var(--accent); }
     .hero h2 { font-size: clamp(1.1rem, 2.5vw, 1.45rem); font-weight: 500; margin-bottom: 1rem; color: #e2e8f0; }
-    .hero p { max-width: 580px; color: #cbd5e1; margin-bottom: 2rem; font-size: 1.05rem; }
+    .hero p { max-width: 600px; color: #cbd5e1; margin-bottom: 2rem; font-size: 1.05rem; }
 
     .btn {
-      display: inline-block; padding: 0.75rem 1.85rem; border-radius: 999px;
-      background: var(--accent); color: #042f2e; font-weight: 600;
-      text-decoration: none; transition: background 0.2s, transform 0.15s;
+      display: inline-block; padding: 0.78rem 1.85rem; border-radius: 999px;
+      background: var(--accent); color: #042f2e; font-weight: 600; font-size: 0.95rem;
+      text-decoration: none; border: none; cursor: pointer;
+      transition: background 0.2s, transform 0.15s;
     }
     .btn:hover { background: var(--accent-hover); color: #fff; transform: translateY(-2px); }
     .btn-outline {
@@ -64,6 +66,7 @@
     .avatar {
       width: 210px; height: 210px; border-radius: 50%; object-fit: cover;
       border: 3px solid var(--accent); box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+      background-color: var(--bg-card);
     }
     .card {
       background: var(--bg-card); border: 1px solid var(--border-subtle);
@@ -71,7 +74,7 @@
       transition: transform 0.2s, border-color 0.2s;
     }
     .card:hover { border-color: rgba(20, 184, 166, 0.5); }
-    .about-meta { margin-top: 1.25rem; font-size: 0.93rem; color: var(--text-muted); display: grid; gap: 0.3rem; }
+    .about-meta { margin-top: 1.25rem; font-size: 0.93rem; color: var(--text-muted); display: grid; gap: 0.35rem; }
     .about-meta a { color: var(--accent); text-decoration: none; }
 
     .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; }
@@ -94,6 +97,34 @@
     .project-card h3 { margin-bottom: 0.55rem; font-size: 1.15rem; }
     .project-card p { color: var(--text-muted); font-size: 0.93rem; margin-bottom: 0.9rem; }
     .project-actions { margin-top: 1.2rem; display: flex; gap: 0.75rem; flex-wrap: wrap; }
+
+    .contact-wrapper { max-width: 640px; margin: 0 auto; }
+    .contact-form { display: grid; gap: 1.15rem; margin-top: 1.25rem; text-align: left; }
+    .form-group { display: grid; gap: 0.4rem; }
+    .form-group label { font-size: 0.9rem; font-weight: 500; color: #cbd5e1; }
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      padding: 0.8rem 1rem;
+      border-radius: 8px;
+      border: 1px solid var(--border-subtle);
+      background-color: var(--bg-input);
+      color: var(--text-main);
+      font-family: inherit;
+      font-size: 0.95rem;
+      transition: border-color 0.2s;
+    }
+    .form-group input:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+    .form-status {
+      font-size: 0.9rem;
+      color: var(--accent);
+      margin-top: 0.5rem;
+      min-height: 1.4rem;
+    }
 
     footer { text-align: center; padding: 2.5rem 1rem; color: var(--text-muted); border-top: 1px solid var(--border-subtle); font-size: 0.9rem; }
     @media (max-width: 720px) {
@@ -118,26 +149,31 @@
 
   <header class="hero">
     <h1>Hi, I’m <span>Sultonboy Aliev</span></h1>
-    <h2>Energy &amp; Sustainability Data Analyst</h2>
-    <p>Turning German wholesale electricity, gas storage, and energy transition data into clear economic and quantitative insights.</p>
+    <h2>Energy &amp; Power Market Analyst</h2>
+    <p>Focused on European energy origination, PPAs, BESS flexibility valuation, and wholesale spot market analytics.</p>
     <a href="#projects" class="btn">See my work</a>
   </header>
 
   <section id="about">
     <h2 class="section-title">About Me</h2>
     <div class="about-grid">
-      <img class="avatar" src="https://github.com/USERNAME.png" alt="Sultonboy Aliev" />
+      <img
+        class="avatar"
+        src="profile.jpg"
+        onerror="this.onerror=null;this.src='https://github.com/sultonboy-aliev.png';"
+        alt="Sultonboy Aliev"
+      />
       <div class="card">
         <p>
           I am an M.Sc. candidate in Global Sustainability Economics at Ruhr-Universität Bochum with a B.Sc. in Economics with Finance.
-          Combining economic modeling with Python, SQL, R, and Power BI, I build reproducible ETL pipelines and analytical dashboards
-          covering German EPEX SPOT wholesale prices, renewable capture rates, natural gas storage dynamics, and EV charging infrastructure.
+          Combining economic modeling with Python, SQL, R, and Power BI, I analyze European wholesale power markets, renewable capture rates,
+          PPA structuring drivers, BESS arbitrage dynamics, and natural gas storage fundamentals.
         </p>
         <div class="about-meta">
           <p><strong>Location:</strong> Bochum, Germany</p>
           <p><strong>Email:</strong> <a href="mailto:alievsultanboy@gmail.com">alievsultanboy@gmail.com</a></p>
           <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/sultonboy-aliev-250b0a206" target="_blank">linkedin.com/in/sultonboy-aliev-250b0a206</a></p>
-          <p><strong>GitHub:</strong> <a href="https://github.com/USERNAME" target="_blank">github.com/USERNAME</a></p>
+          <p><strong>GitHub:</strong> <a href="https://github.com/sultonboy-aliev" target="_blank">github.com/sultonboy-aliev</a></p>
           <p><strong>Languages:</strong> English, German, Russian, Uzbek</p>
         </div>
       </div>
@@ -164,14 +200,14 @@
     <h2 class="section-title">Certifications &amp; Technical Stack</h2>
     <div class="grid-2">
       <div class="card">
-        <h3>DATEV Wissensnachweis Rechnungswesen</h3>
-        <p class="subtitle-accent">DATEV Students online · 2026</p>
-        <p class="muted-text">Verified accounting and financial reporting fundamentals under German standards.</p>
+        <h3>Data Analytics &amp; Programming Certificates</h3>
+        <p class="subtitle-accent">Kaggle Verified Credentials · 2026</p>
+        <p class="muted-text">Completed certified tracks in Python, Pandas, Intro to SQL, Data Cleaning, and Intro to Programming.</p>
       </div>
       <div class="card">
-        <h3>Data Analytics &amp; Programming</h3>
-        <p class="subtitle-accent">Kaggle Verified Micro-Courses · 2026</p>
-        <p class="muted-text">Completed tracks in Python, pandas, SQL, and Data Cleaning, backed by hands-on energy market repositories.</p>
+        <h3>Quantitative &amp; BI Toolkit</h3>
+        <p class="subtitle-accent">Energy Modeling &amp; Data Engineering</p>
+        <p class="muted-text">End-to-end data ingestion, relational modeling, econometric testing, and executive dashboarding.</p>
         <div style="margin-top: 0.6rem;">
           <span class="tag">Python (pandas, NumPy)</span>
           <span class="tag">SQL / SQLite</span>
@@ -197,7 +233,7 @@
         <p>End-to-end Python, SQL, and Power BI pipeline analyzing German EPEX SPOT wholesale prices and renewable capture rates by combining electricity production and consumption.</p>
         <div><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Power BI</span></div>
         <div class="project-actions">
-          <a class="btn btn-outline" href="https://github.com/USERNAME/German-Power-Market-Engine" target="_blank">View Repository</a>
+          <a class="btn btn-outline" href="https://github.com/sultonboy-aliev/German-Power-Market-Engine" target="_blank">View Repository</a>
         </div>
       </div>
 
@@ -206,7 +242,7 @@
         <p>Empirical analysis of German natural gas storage trajectories, evaluating drivers behind the 80% storage target and market policy scenarios.</p>
         <div><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Energy Economics</span></div>
         <div class="project-actions">
-          <a class="btn btn-outline" href="https://github.com/USERNAME/German-Gas-Storage-Weather-Analysis" target="_blank">View Repository</a>
+          <a class="btn btn-outline" href="https://github.com/sultonboy-aliev/German-Gas-Storage-Weather-Analysis" target="_blank">View Repository</a>
         </div>
       </div>
 
@@ -215,7 +251,7 @@
         <p>Python, pandas, NumPy, SQLite3, and Power BI Star Schema analysis covering 119,019 German EV charging stations.</p>
         <div><span class="tag">Star Schema</span><span class="tag">SQLite3</span><span class="tag">Power BI</span></div>
         <div class="project-actions">
-          <a class="btn btn-outline" href="https://github.com/USERNAME/German-EV-Charging-Infrastructure-Analysis" target="_blank">View Repository</a>
+          <a class="btn btn-outline" href="https://github.com/sultonboy-aliev/German-EV-Charging-Infrastructure-Analysis" target="_blank">View Repository</a>
         </div>
       </div>
 
@@ -224,23 +260,43 @@
         <p>SMARD.de time-series pipelines tracking German electricity generation mix (Jan–Sep 2026) and electricity consumption patterns (Jan–Oct 2026).</p>
         <div><span class="tag">pandas</span><span class="tag">SQLite3</span><span class="tag">Power BI</span></div>
         <div class="project-actions">
-          <a class="btn btn-outline" href="https://github.com/USERNAME/German-Energy-Generation-Analysis" target="_blank">Generation Repo</a>
-          <a class="btn btn-outline" href="https://github.com/USERNAME/german-electricity-consumption-analysis_2026" target="_blank">Consumption Repo</a>
+          <a class="btn btn-outline" href="https://github.com/sultonboy-aliev/German-Energy-Generation-Analysis" target="_blank">Generation Repo</a>
+          <a class="btn btn-outline" href="https://github.com/sultonboy-aliev/german-electricity-consumption-analysis_2026" target="_blank">Consumption Repo</a>
         </div>
       </div>
     </div>
   </section>
 
   <section id="contact">
-    <div class="card" style="text-align: center;">
-      <h2 class="section-title" style="margin-bottom: 0.75rem;">Let’s Work Together</h2>
-      <p class="muted-text" style="margin-bottom: 1.5rem;">Available for Working Student (Werkstudent) roles in Energy Economics, Decarbonization, and Data Analytics.</p>
-      <a href="mailto:alievsultanboy@gmail.com" class="btn">Send Message</a>
+    <div class="contact-wrapper">
+      <div class="card">
+        <h2 class="section-title" style="margin-bottom: 0.5rem;">Contact Me</h2>
+        <p class="muted-text">Reach out regarding Working Student (Werkstudent) roles in Energy Origination, Power Market Analytics, or Decarbonization.</p>
+
+        <form class="contact-form" onsubmit="sendContactEmail(event)">
+          <div class="form-group">
+            <label for="sender-name">Name</label>
+            <input type="text" id="sender-name" name="name" placeholder="Your full name" required />
+          </div>
+          <div class="form-group">
+            <label for="sender-email">Email</label>
+            <input type="email" id="sender-email" name="email" placeholder="your.email@company.com" required />
+          </div>
+          <div class="form-group">
+            <label for="sender-message">Message</label>
+            <textarea id="sender-message" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+          </div>
+          <div>
+            <button type="submit" class="btn">Send Message</button>
+          </div>
+          <p class="form-status" id="form-status"></p>
+        </form>
+      </div>
     </div>
   </section>
 
   <footer>
-    © 2026 Sultonboy Aliev · <a href="https://github.com/USERNAME" style="color: var(--accent); text-decoration: none;">GitHub</a> · <a href="https://www.linkedin.com/in/sultonboy-aliev-250b0a206" style="color: var(--accent); text-decoration: none;">LinkedIn</a>
+    © 2026 Sultonboy Aliev · <a href="https://github.com/sultonboy-aliev" style="color: var(--accent); text-decoration: none;">GitHub</a> · <a href="https://www.linkedin.com/in/sultonboy-aliev-250b0a206" style="color: var(--accent); text-decoration: none;">LinkedIn</a>
   </footer>
 
   <script>
@@ -250,6 +306,20 @@
       document.querySelectorAll('.project-card').forEach(card => {
         card.style.display = (category === 'all' || card.dataset.category === category) ? 'block' : 'none';
       });
+    }
+
+    function sendContactEmail(event) {
+      event.preventDefault();
+      const name = document.getElementById('sender-name').value.trim();
+      const email = document.getElementById('sender-email').value.trim();
+      const message = document.getElementById('sender-message').value.trim();
+
+      const subject = encodeURIComponent(`Portfolio Inquiry from ${name}`);
+      const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`);
+
+      window.location.href = `mailto:alievsultanboy@gmail.com?subject=${subject}&body=${body}`;
+      document.getElementById('form-status').textContent =
+        'Opening your email app addressed to alievsultanboy@gmail.com...';
     }
   </script>
 </body>
